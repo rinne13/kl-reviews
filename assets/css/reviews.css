@@ -1,0 +1,19 @@
+.krl-reviews { margin: 2rem 0; }
+.krl-reviews__head {
+  display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1rem;
+}
+.krl-reviews__title { margin:0; font-size:1.5rem; font-weight:700; }
+.krl-reviews__all { font-weight:600; text-decoration:none; color:#1b5e20; }
+.krl-reviews__all:hover { text-decoration:underline; }
+
+.krl-reviews__list { display:grid; gap:1rem; }
+.krl-review {
+  border:1px solid #eaecef; border-radius:12px; padding:1rem 1.25rem; background:#fff;
+}
+.krl-review__name { margin:0 0 .5rem; font-size:1.1rem; }
+.krl-review__content p { margin:.5rem 0; }
+
+.krl-reviews__empty {
+  border:1px dashed #e2e8f0; border-radius:16px; padding:2rem; background:#fafcfe;
+  text-align:center; color:#6b7280;
+}
